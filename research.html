@@ -4,36 +4,381 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Research | Shubham Singh</title>
+    <meta name="description" content="Research themes by Shubham Singh – geospatial AI for environmental health and hazards, energy-based transformers in EO, deep learning for Earth observation, InSAR, optical–SAR fusion, and polarimetric SAR.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+    <script defer src="script.js"></script>
 </head>
 <body>
 
-    <!-- Header Section -->
-    <header class="research-header">
-        <h1>Research</h1>
-        <nav class="top-nav">
-            <a href="index.html" class="nav-btn">Home</a>
-            <a href="about.html" class="nav-btn">About</a>
-            <a href="publications.html" class="nav-btn">Publications</a>
-            <a href="contact.html" class="nav-btn">Contact</a>
-        </nav>
-    </header>
-
-    <!-- Under Construction Section -->
-    <main class="research-container">
-        <div class="under-construction">
-            <h2>🚧 Page Under Construction 🚧</h2>
-            <p>
-                I am working on this part to bring you exciting research updates. Check back soon for more content!
-            </p>
-            <img src="assets/under_construction.svg" alt="Under Construction Illustration">
+    <nav class="site-nav">
+        <div class="nav-inner">
+            <a href="index.html" class="nav-brand">Shubham Singh</a>
+            <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="primary-nav">☰</button>
+            <ul class="nav-links" id="primary-nav">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="research.html">Research</a></li>
+                <li><a href="publications.html">Publications</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
         </div>
+    </nav>
+
+    <main class="container">
+
+        <!-- Page intro -->
+        <section class="research-intro">
+            <h1>Research</h1>
+            <p>
+                My work develops physically grounded, data-driven methods to monitor Earth's surface from
+                space and the air. The themes below are continuing methodological threads: ideas and
+                tools that travel across projects, sensors, and study regions. The first three describe
+                the directions I am actively pushing today; the remaining three are the methodological
+                foundations they rest on.
+            </p>
+            <div class="research-toc" aria-label="Jump to research theme">
+                <a href="#geo-ai">Geospatial AI for Health &amp; Hazards</a>
+                <a href="#ebt">Energy-Based Transformers</a>
+                <a href="#deep-learning">Deep Learning for EO</a>
+                <a href="#insar">InSAR</a>
+                <a href="#fusion">Optical–SAR Fusion</a>
+                <a href="#polarimetry">Polarimetric SAR</a>
+            </div>
+        </section>
+
+        <!-- Section divider -->
+        <div class="research-band">
+            <span>Active directions</span>
+        </div>
+
+        <!-- Theme 1 (top): Geospatial AI for Health & Hazards -->
+        <section class="research-theme" id="geo-ai">
+            <div class="theme-text">
+                <h2>Geospatial AI for Environmental Health &amp; Hazards</h2>
+                <p class="theme-pitch">Linking remotely sensed environmental fields with spatial machine learning to study disease risk and natural-hazard regimes at scales that matter for policy.</p>
+                <p>
+                    Environmental health applications need variables that vary on <strong>ecological</strong>
+                    rather than administrative boundaries (vegetation status, surface moisture, temperature
+                    proxies, and land-cover mosaics) merged with socioeconomic indicators where available.
+                    Graph-based and spatially-aware deep models express the heterogeneous connectivity
+                    between zones and let predictors separate <em>local forcing</em> from <em>regional
+                    spillovers</em>.
+                </p>
+                <p>
+                    A first axis of this work develops <strong>ecozone-specific predictive models for dengue
+                    outbreaks in Peru</strong>, combining vegetation indices, surface moisture, and climate
+                    with mobility and socioeconomic data to identify spatial drivers of disease hotspots.
+                    A second axis is <strong>global landslide regime analysis</strong>: using multi-sensor
+                    Earth observation and climate descriptors to characterise where events concentrate and
+                    which environmental controls recur across regions, supporting risk framing in
+                    data-scarce areas.
+                </p>
+                <p>
+                    The emphasis throughout is on <em>transparent covariate design</em> and <em>scale
+                    crossings</em>, connecting local outbreaks and slope-scale failures to planetary
+                    envelopes of hazard.
+                </p>
+                <div class="theme-keywords">
+                    <span>dengue risk modelling</span>
+                    <span>landslide regimes</span>
+                    <span>graph &amp; spatial ML</span>
+                    <span>multi-sensor stacks</span>
+                    <span>environmental health</span>
+                </div>
+            </div>
+            <aside class="theme-callout">
+                <div class="callout-header">Active project</div>
+                <h3>Dengue × Peru × Earth observation</h3>
+                <p>
+                    Ecozone-stratified models combining Sentinel-derived environmental fields with
+                    socioeconomic indicators to forecast outbreak-prone regions and identify which
+                    covariates drive risk in each ecological setting.
+                </p>
+                <span class="callout-status">Submitted to <em>Science of Remote Sensing</em></span>
+                <hr>
+                <h3>Global landslide regimes</h3>
+                <p>
+                    Multi-sensor Earth observation (SAR, optical, climate) used to characterise
+                    where landslides concentrate globally and how environmental and geomorphic
+                    controls recur across regions.
+                </p>
+                <ul class="callout-stats">
+                    <li><strong>Peru, Southeast Asia, South America</strong><span>study regions</span></li>
+                    <li><strong>Sentinel-1 / Sentinel-2 / climate reanalysis</strong><span>data backbone</span></li>
+                    <li><strong>Postdoctoral, Tufts UEP</strong><span>ongoing 2024 →</span></li>
+                </ul>
+            </aside>
+        </section>
+
+        <!-- Theme 2 (top): Energy-Based Transformers in RS -->
+        <section class="research-theme reverse" id="ebt">
+            <div class="theme-text">
+                <h2>Energy-Based Transformers in Remote Sensing</h2>
+                <p class="theme-pitch">A frontier thread: replacing softmax with an energy function that supports iterative refinement, calibrated uncertainty, and physics-aware fusion.</p>
+                <p>
+                    Standard discriminative heads normalise scores through softmax and return a single
+                    forward pass. <strong>Energy-Based Transformers (EBT)</strong> instead associate each
+                    configuration <em>(x, y)</em> — input and candidate output — with a scalar
+                    <em>energy</em> <strong>E(x, y)</strong>; low energy means high compatibility. This
+                    reframes inference itself.
+                </p>
+                <p>
+                    Three mechanisms make EBTs particularly attractive for Earth observation. First,
+                    <strong>iterative refinement</strong>: small gradient or sampling moves improve a
+                    prediction while the input is held fixed, useful when SAR retrievals start from a
+                    noisy initial guess. Second, <strong>multi-modal coupling</strong>: optical and SAR
+                    features can <em>jointly minimise a coupled energy</em> rather than fusing only at a
+                    shared feature layer. Third, <strong>calibrated conservatism</strong>:
+                    out-of-distribution pixel types receive higher energy, instead of overconfident
+                    softmax saturation.
+                </p>
+                <p>
+                    The promise for remote sensing is concrete. Physics-informed energy penalties keep
+                    inversions close to the manifold of plausible scattering responses (e.g. Water Cloud
+                    or radiative-transfer predictions), and test-time computation becomes a tool for
+                    <em>global map coherence under uncertainty</em>.
+                </p>
+                <div class="theme-keywords">
+                    <span>E(x, y) energy function</span>
+                    <span>iterative refinement</span>
+                    <span>physics-informed penalties</span>
+                    <span>calibrated rejection</span>
+                    <span>multi-modal coupling</span>
+                </div>
+            </div>
+            <aside class="theme-callout">
+                <div class="callout-header">Methodological direction</div>
+                <h3>Why EBT for EO?</h3>
+                <ul class="callout-list">
+                    <li><strong>Sparse, noisy labels.</strong> EBT training does not need a categorical target distribution per pixel; it can learn a compatibility score on whatever labels exist.</li>
+                    <li><strong>Heavy-tailed SAR statistics.</strong> Energy heads sidestep the calibration failure modes of softmax under speckle.</li>
+                    <li><strong>Physics inside the loss.</strong> Forward scattering models become explicit penalty terms rather than post-hoc consistency checks.</li>
+                    <li><strong>Test-time compute = inference quality.</strong> Refinement steps trade FLOPs for sharper, more coherent maps.</li>
+                </ul>
+                <hr>
+                <h3>What I'm exploring</h3>
+                <p>
+                    Energy-based heads on transformer backbones for SAR–optical fusion;
+                    coupling terms that anchor predictions to Water Cloud / IEM forward
+                    models; OOD detection for cross-region transfer.
+                </p>
+                <span class="callout-status">Ready for submission</span>
+            </aside>
+        </section>
+
+        <!-- Theme 3 (top): Deep Learning for EO -->
+        <section class="research-theme" id="deep-learning">
+            <div class="theme-text">
+                <h2>Deep Learning for Earth Observation</h2>
+                <p class="theme-pitch">Building and adapting representation learners that respect scale, speckle, topology, and limited labels.</p>
+                <p>
+                    Convolutional and U-Net-style encoders remain workhorses for local textures and
+                    multi-resolution pyramids. <strong>Vision transformers</strong> and
+                    <strong>Earth-observation foundation models</strong> (Prithvi-class, SatMAE, and
+                    related self-supervised pretraining on planet-scale satellite corpora) shift the
+                    question from "train from scratch" to "transfer, fine-tune, and design task heads"
+                    that match SAR's heavy-tailed statistics or optical's cloud gaps.
+                </p>
+                <p>
+                    Many environmental phenomena are explicitly relational: hydrology, ecological zones,
+                    and disease spillovers call for <strong>graph neural networks</strong> where nodes are
+                    regions and edges encode contiguity or covariate similarity. A cross-cutting interest
+                    is <strong>self-supervised pretraining on Sentinel time series</strong> to learn
+                    seasonally stable features before attaching sparse ground labels.
+                </p>
+                <p>
+                    Fusion of SAR scattering with optical reflectance, the focus of theme 5 below, has
+                    consistently been a place where deep networks earn their keep, recovering biophysical
+                    parameters where either modality alone is ambiguous. In published work, a SAR–optical
+                    deep fusion approach reached <strong>≥ 91% validation accuracy on LAI retrieval</strong>.
+                </p>
+                <div class="theme-keywords">
+                    <span>U-Net / CNN</span>
+                    <span>Vision Transformer</span>
+                    <span>Prithvi · SatMAE</span>
+                    <span>self-supervised pretraining</span>
+                    <span>graph neural networks</span>
+                    <span>PyTorch</span>
+                </div>
+            </div>
+            <aside class="theme-callout">
+                <div class="callout-header">Toolkit</div>
+                <h3>Architectures</h3>
+                <ul class="callout-list">
+                    <li><strong>CNN / U-Net</strong>: pixel-level retrieval, masks, residual heads</li>
+                    <li><strong>ViT &amp; hybrids</strong>: global context across patch tokens</li>
+                    <li><strong>EO foundation models</strong>: frozen encoders + lightweight task heads</li>
+                    <li><strong>GNNs</strong>: explicit spatial dependence between regions</li>
+                </ul>
+                <hr>
+                <h3>Selected outcome</h3>
+                <p>
+                    <strong>≥ 91% validation accuracy on LAI</strong> via SAR–optical fusion with a
+                    modified Integral Equation Model (IEEE GRSL, 2024).
+                </p>
+                <p class="no-mb">
+                    <a href="https://doi.org/10.1109/LGRS.2024.3453046" target="_blank" rel="noopener">DOI ↗</a>
+                </p>
+            </aside>
+        </section>
+
+        <!-- Section divider -->
+        <div class="research-band">
+            <span>Methodological foundations</span>
+        </div>
+
+        <!-- Theme 4: InSAR -->
+        <section class="research-theme reverse" id="insar">
+            <div class="theme-text">
+                <h2>InSAR: Phase, Coherence &amp; Surface Motion</h2>
+                <p class="theme-pitch">Treating interferometric phase as an observable of deformation, failure, and material state, from city subsidence to mountain slopes and ice.</p>
+                <p>
+                    Interferometric SAR compares phases between satellite or airborne passes to infer
+                    line-of-sight path changes at sub-wavelength precision. In practice the science is as
+                    much about <strong>quality masks and time-series estimators</strong> as about a single
+                    interferogram: phase wrapping, atmospheric propagation, processing biases, and
+                    temporal decorrelation dominate the error budget.
+                </p>
+                <p>
+                    My research develops end-to-end pipelines spanning baseline-aware pairing,
+                    interferogram formation and filtering, coherence-based masking, phase unwrapping, and
+                    time-series estimators (SBAS, PSI). Interpretation extends across <strong>ground
+                    subsidence</strong>, <strong>landslide creep</strong>, <strong>glacier dynamics</strong>,
+                    and <strong>co- and post-seismic displacement</strong>.
+                </p>
+                <div class="theme-keywords">
+                    <span>SLC pairing</span>
+                    <span>Goldstein filter</span>
+                    <span>coherence</span>
+                    <span>phase unwrapping</span>
+                    <span>SBAS</span>
+                    <span>PSI</span>
+                </div>
+            </div>
+            <aside class="theme-callout">
+                <div class="callout-header">Methodology</div>
+                <h3>End-to-end InSAR pipeline</h3>
+                <ul class="callout-list">
+                    <li><strong>SLC pairing</strong> with baseline-aware geometry</li>
+                    <li><strong>Interferogram formation</strong> + Goldstein filtering</li>
+                    <li><strong>Coherence-based masking</strong> for noise rejection</li>
+                    <li><strong>Phase unwrapping</strong> in 2D / sparse networks</li>
+                    <li><strong>Time-series estimators</strong> (SBAS, PSI)</li>
+                </ul>
+                <hr>
+                <h3>Applications</h3>
+                <p>
+                    Ground subsidence, landslide creep, glacier dynamics, and co- and post-seismic
+                    displacement across satellite and airborne baselines.
+                </p>
+            </aside>
+        </section>
+
+        <!-- Theme 5: Optical–SAR Fusion -->
+        <section class="research-theme" id="fusion">
+            <div class="theme-text">
+                <h2>Optical–SAR Fusion for Land-Surface Biophysics</h2>
+                <p class="theme-pitch">Fusing reflectance with scattering: turning two partial views of the planet into one consistent estimate.</p>
+                <p>
+                    Optical sensors emphasise <strong>canopy chemistry and photosynthetic activity</strong>
+                    (chlorophyll-linked reflectance) but suffer cloud gaps and saturate on structure at
+                    high LAI. SAR emphasises <strong>geometry, dielectric properties, and volumetric
+                    scattering</strong>, operating day or night through clouds, but its semantics are
+                    entangled with soil moisture and roughness. Fusion is therefore not just "more
+                    bands"; it is a deliberate interpolation between failure modes.
+                </p>
+                <p>
+                    This thread spans signal-, feature-, and decision-level fusion: from physically-coupled
+                    pathways through modified Integral Equation Models and Water Cloud variants, to deep
+                    networks that learn residual corrections where linearised physics underfits.
+                    Applications include leaf area index, soil-moisture disaggregation, biomass proxies,
+                    land cover, and change detection.
+                </p>
+                <div class="theme-keywords">
+                    <span>Sentinel-2 MSI</span>
+                    <span>Sentinel-1</span>
+                    <span>multi-modal encoders</span>
+                    <span>early / late fusion</span>
+                    <span>biophysical retrieval</span>
+                </div>
+            </div>
+            <aside class="theme-callout">
+                <div class="callout-header">Why fuse?</div>
+                <h3>Complementary failure modes</h3>
+                <ul class="callout-list">
+                    <li><strong>Optical</strong>: rich chemistry, saturates on structure, cloud-limited</li>
+                    <li><strong>SAR</strong>: penetrates clouds and night, entangled with soil &amp; roughness</li>
+                    <li><strong>Fusion</strong>: interpolates between these, recovering signal each modality misses</li>
+                </ul>
+                <hr>
+                <h3>Selected outcome</h3>
+                <p>
+                    <strong>≥ 91% validation accuracy on LAI</strong> via SAR–optical fusion with a
+                    modified Integral Equation Model.
+                </p>
+                <p class="no-mb">
+                    <a href="https://doi.org/10.1109/LGRS.2024.3453046" target="_blank" rel="noopener">IEEE GRSL 2024 ↗</a>
+                </p>
+            </aside>
+        </section>
+
+        <!-- Theme 6: Polarimetric SAR -->
+        <section class="research-theme reverse" id="polarimetry">
+            <div class="theme-text">
+                <h2>Polarimetric SAR &amp; Scattering Models</h2>
+                <p class="theme-pitch">Connecting polarimetric observables to canopy and soil state through interpretable decompositions and radiative-transfer scattering models.</p>
+                <p>
+                    Full and compact polarimetry encode how electromagnetic waves interact with oriented
+                    vegetation, soil roughness, and moisture, not as a single brightness but as a
+                    partition among <strong>surface</strong>, <strong>volume</strong>, and
+                    <strong>double-bounce</strong> mechanisms. A persistent thread in this research is to
+                    stabilise mechanism separation in dual-pol and time-series settings, where classical
+                    eigen-based decompositions can become ill-conditioned, by combining <em>optimised
+                    decomposition schemes</em> with explicit first-order radiative transfer.
+                </p>
+                <p>
+                    These physical models do double duty: they provide physics-aware targets and
+                    regularisers for learned predictors, and they make explicit where purely empirical
+                    mappings break, at biomass saturation, under strong soil-moisture and structure
+                    coupling, or when phenology decouples optical greenness from radar penetration.
+                </p>
+                <div class="theme-keywords">
+                    <span>Pauli decomposition</span>
+                    <span>Water Cloud Model</span>
+                    <span>IEM</span>
+                    <span>Sentinel-1 SLC</span>
+                    <span>volume / surface partition</span>
+                </div>
+            </div>
+            <aside class="theme-callout">
+                <div class="callout-header">Toolkit</div>
+                <h3>Scattering models</h3>
+                <ul class="callout-list">
+                    <li><strong>Water Cloud Model</strong>: modified with first-order backscatter</li>
+                    <li><strong>Integral Equation Model</strong>: surface roughness &amp; moisture</li>
+                    <li><strong>Pauli &amp; eigen-based decomposition</strong> for dual- and full-pol</li>
+                    <li><strong>First-order radiative transfer</strong>: bistatic and monostatic</li>
+                </ul>
+                <hr>
+                <h3>Selected anchors</h3>
+                <p class="no-mb">
+                    <a href="https://doi.org/10.1016/j.rse.2023.113756" target="_blank" rel="noopener">RSE 2023</a> · first-order Water Cloud for LAI<br>
+                    <a href="https://doi.org/10.1080/01431161.2023.2251187" target="_blank" rel="noopener">IJRS 2023</a> · optimised dual-pol decomposition
+                </p>
+            </aside>
+        </section>
+
+        <section class="research-cta">
+            <p>For the full publication record, see the publications page.</p>
+            <p><a href="publications.html" class="see-all-link">View publications →</a></p>
+        </section>
+
     </main>
 
-    <!-- Footer Section -->
-    <footer>
-        <p>&copy; 2024 Shubham Singh. All Rights Reserved.</p>
+    <footer class="site-footer">
+        <p>&copy; 2026 Shubham Singh · Last updated May 2026 · Built with care.</p>
     </footer>
 
 </body>

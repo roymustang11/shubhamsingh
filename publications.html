@@ -4,131 +4,236 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Publications | Shubham Singh</title>
+    <meta name="description" content="Peer-reviewed publications by Shubham Singh in remote sensing, SAR polarimetry, and geospatial machine learning.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+    <script defer src="script.js"></script>
 </head>
 <body>
 
-    <!-- Header Section -->
-    <header class="publications-header">
-        <h1>Publications</h1>
-        <nav class="top-nav">
-            <a href="index.html" class="nav-btn">Home</a>
-            <a href="about.html" class="nav-btn">About</a>
-            <a href="research.html" class="nav-btn">Research</a>
-            <a href="contact.html" class="nav-btn">Contact</a>
-        </nav>
-    </header>
-
-    <!-- Publications Section -->
-    <main class="publications-container">
-
-        <!-- Year 2024 -->
-        <div class="year-section">
-            <div class="year-ribbon">2024</div>
-            <div class="publication-cards">
-                <div class="publication-card">
-                    <a href="https://doi.org/10.1109/LGRS.2024.3453046" target="_blank">
-                        <h3>Fusion of optical and SAR data using three approaches for the estimation of LAI with modified Integral Equation model</h3>
-                    </a>
-                    <p><strong>Shubham Kumar Singh</strong>, Rajendra Prasad, Suraj A. Yadav, Prashant K Srivastava, Gulab Singh, Hari Shanker Srivastava</p>
-                    <p><em>IEEE Geoscience and Remote Sensing Letters (2024)</em></p>
-                </div>
-                <div class="publication-card">
-                    <a href="https://doi.org/10.1016/j.pce.2024.103594" target="_blank">
-                        <h3>Development of a new Vegetation Modulated Soil Moisture Index for the spatial disaggregation of SMAP soil moisture data product</h3>
-                    </a>
-                    <p>Jyoti Sharma, Rajendra Prasad, Prashant K Srivastava, Suraj A. Yadav, <strong>Shubham K. Singh</strong>, Bhagyashree Verma</p>
-                    <p><em>Physics and Chemistry of the Earth (2024)</em></p>
-                </div>
-                <div class="publication-card">
-                    <a href="https://doi.org/10.1016/j.rsase.2024.101443" target="_blank">
-                        <h3>Improved radar vegetation water content integration for SMAP soil moisture retrieval</h3>
-                    </a>
-                    <p>Jyoti Sharma, Rajendra Prasad, Prashant K Srivastava, <strong>Shubham K. Singh</strong>, Suraj A. Yadav, Dharmendra Kumar Pandey</p>
-                    <p><em>Remote Sensing Applications: Society and Environment (2024)</em></p>
-                </div>
-            </div>
+    <nav class="site-nav">
+        <div class="nav-inner">
+            <a href="index.html" class="nav-brand">Shubham Singh</a>
+            <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="primary-nav">☰</button>
+            <ul class="nav-links" id="primary-nav">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="research.html">Research</a></li>
+                <li><a href="publications.html">Publications</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
         </div>
+    </nav>
 
-        <!-- Year 2023 -->
-        <div class="year-section">
-            <div class="year-ribbon">2023</div>
-            <div class="publication-cards">
-                <div class="publication-card">
-                    <a href="https://doi.org/10.1016/j.rse.2023.113756" target="_blank">
-                        <h3>Incorporation of first-order backscattered power in Water Cloud Model for improving the leaf area index retrieval using dual-polarized Sentinel-1 SAR data</h3>
-                    </a>
-                    <p><strong>Shubham Kumar Singh</strong>, Rajendra Prasad, Prashant K Srivastava, Suraj A Yadav, Vijay P Yadav, Jyoti Sharma</p>
-                    <p><em>Remote Sensing of Environment (2023)</em></p>
-                </div>
-                <div class="publication-card">
-                    <a href="https://doi.org/10.1080/01431161.2023.2251187" target="_blank">
-                        <h3>Improved accuracy of volume power estimated from optimized dual polarized SAR decomposition</h3>
-                    </a>
-                    <p><strong>Shubham Kumar Singh</strong>, Rajendra Prasad, Vivek Tiwari, Prashant K Srivastava</p>
-                    <p><em>International Journal of Remote Sensing (2023)</em></p>
-                </div>
-            </div>
-        </div>
+    <main class="container">
 
-        <!-- Year 2022 -->
-        <div class="year-section">
-            <div class="year-ribbon">2022</div>
-            <div class="publication-cards">
-                <div class="publication-card">
-                    <a href="https://doi.org/10.1080/01431161.2022.2150098" target="_blank">
-                        <h3>Synergy of dual–polarimetric radar vegetation descriptor and Gaussian processes regression algorithm for estimation of leaf area index</h3>
-                    </a>
-                    <p><strong>Shubham Kumar Singh</strong>, Rajendra Prasad, Vijay Pratap Yadav, Suraj A. Yadav, Jyoti Sharma, Prashant K. Srivastava</p>
-                    <p><em>International Journal of Remote Sensing (2022)</em></p>
-                </div>
-                <div class="publication-card">
-                    <a href="https://doi.org/10.1016/j.rse.2022.112959" target="_blank">
-                        <h3>Far-field bistatic scattering simulation for rice crop biophysical parameters retrieval using modified radiative transfer model at X-and C-band</h3>
-                    </a>
-                    <p>Suraj A. Yadav, Rajendra Prasad, Vijay P. Yadav, Bhagyashree Verma, <strong>Shubham K. Singh</strong>, Jyoti Sharma</p>
-                    <p><em>Remote Sensing of Environment (2022)</em></p>
-                </div>
-                <div class="publication-card">
-                    <a href="https://doi.org/10.1016/j.rse.2022.112959" target="_blank">
-                        <h3>Time-series polarimetric bistatic scattering decomposition using comprehensive modified first-order radiative transfer model at C-band for vegetative terrain and validation</h3>
-                    </a>
-                    <p>Yadav, Suraj A., Rajendra Prasad, Prashant K. Srivastava, <strong>Shubham K. Singh</strong>, Jyoti Sharma, Sumana Khamrai</p>
-                    <p><em>International Journal of Remote Sensing (2022)</em></p>
-                </div>
-            </div>
-        </div>
+        <section class="section section--intro">
+            <h2>Publications</h2>
+            <p class="muted small tight-mb">
+                Also available on
+                <a href="https://scholar.google.com/citations?user=nNYoDawAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>.
+                Author tags:
+                <span class="pub-tag first">First author</span>
+                <span class="pub-tag coauthor">Co-author</span>
+                <span class="pub-tag review">Under review</span>
+            </p>
+        </section>
 
-        <!-- Year 2021 -->
-        <div class="year-section">
-            <div class="year-ribbon">2021</div>
-            <div class="publication-cards">
-                <div class="publication-card">
-                    <a href="https://doi.org/10.1117/1.JRS.15.014514" target="_blank">
-                        <h3>Roughness characterization and disaggregation of coarse resolution SMAP soil moisture using single-channel algorithm</h3>
-                    </a>
-                    <p>Jyoti Sharma, Rajendra Prasad, Prashant K. Srivastava, <strong>Shubham K. Singh</strong></p>
-                    <p><em>Journal of Applied Remote Sensing (2021)</em></p>
-                </div>
+        <!-- Under review / submitted -->
+        <section class="section section--pubs">
+            <div class="pub-year-block">
+                <h3 class="pub-year-heading">Under Review / Preprints</h3>
+                <ol class="pub-list">
+                    <li>
+                        <strong>Enhanced First-Order Radiative Transfer Model for Soil Moisture and LAI Retrieval from Sentinel-1 SAR Data: A Monostatic Approach.</strong>
+                        Co-authors and <strong>S. K. Singh</strong> (second author).
+                        <em>Remote Sensing of Environment</em>, under revision (2026).
+                        <span class="pub-tag review">Under revision</span>
+                    </li>
+                    <li>
+                        <strong>Estimating biophysical and biochemical parameters from a novel half-range pseudo-hyperspectral image generated from UAV imagery.</strong>
+                        Co-authors and <strong>S. K. Singh</strong>.
+                        <em>International Journal of Remote Sensing</em>, under revision (2026).
+                        <span class="pub-tag review">Under revision</span>
+                    </li>
+                    <li>
+                        <strong>Analytically Modified Anisotropic First-order Radiative Transfer Model Calibration via X- and L-Band Bistatic Radar Measurements over Vegetation.</strong>
+                        Co-authors and <strong>S. K. Singh</strong>.
+                        <em>IEEE Transactions on Geoscience and Remote Sensing (TGRS)</em>, submitted (2026).
+                        <span class="pub-tag review">Submitted</span>
+                    </li>
+                    <li>
+                        <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4963946" target="_blank" rel="noopener"><strong>Integration of Modified Water Cloud and Dubois Models with Novel Interaction Terms for Precise Estimation of Soil Moisture and Leaf Area Index from C-Band SAR Data.</strong></a>
+                        S. Roy, R. Prasad, <strong>S. K. Singh</strong>, P. K. Srivastava, G. Singh, H. S. Srivastava, et al.
+                        <em>SSRN preprint</em> (4963946).
+                        <span class="pub-tag coauthor">Co-author</span>
+                        <span class="pub-tag review">Preprint</span>
+                    </li>
+                </ol>
             </div>
-        </div>
+        </section>
 
-        <!-- Year 2019 -->
-        <div class="year-section">
-            <div class="year-ribbon">2019</div>
-            <div class="publication-cards">
-                <div class="publication-card">
-                    <h3>A Comparison of Machine-Learning Regression Algorithms for the Estimation of LAI Using Landsat-8 Satellite Data</h3>
-                    <p>VP Yadav, R Prasad, R Bala, AK Vishwakarma, SA Yadav, <strong>SK Singh</strong></p>
-                    <p><em>International Society for Photogrammetry and Remote Sensing (2019)</em></p>
-                </div>
+        <!-- 2026 -->
+        <section class="section section--pubs">
+            <div class="pub-year-block">
+                <h3 class="pub-year-heading">2026</h3>
+                <ol class="pub-list">
+                    <li>
+                        <strong>Evaluating various vegetation indices in triangle method to enhance high-resolution soil moisture estimation.</strong>
+                        Co-authors and <strong>S. K. Singh</strong>.
+                        <em>Advances in Space Research</em>, 2026.
+                        <span class="pub-tag coauthor">Co-author</span>
+                    </li>
+                </ol>
             </div>
-        </div>
+        </section>
+
+        <!-- 2025 -->
+        <section class="section section--pubs">
+            <div class="pub-year-block">
+                <h3 class="pub-year-heading">2025</h3>
+                <ol class="pub-list">
+                    <li>
+                        <a href="https://doi.org/10.1016/j.rsase.2024.101443" target="_blank" rel="noopener"><strong>Improved radar vegetation water content integration for SMAP soil moisture retrieval.</strong></a>
+                        J. Sharma, R. Prasad, P. K. Srivastava, <strong>S. K. Singh</strong>, S. A. Yadav, D. K. Pandey.
+                        <em>Remote Sensing Applications: Society and Environment</em>, 2025.
+                        <span class="pub-tag coauthor">Co-author</span>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- 2024 -->
+        <section class="section section--pubs">
+            <div class="pub-year-block">
+                <h3 class="pub-year-heading">2024</h3>
+                <ol class="pub-list">
+                    <li>
+                        <a href="https://doi.org/10.1109/LGRS.2024.3453046" target="_blank" rel="noopener"><strong>Fusion of optical and SAR data using three approaches for the estimation of LAI with modified Integral Equation Model.</strong></a>
+                        <strong>S. K. Singh</strong>, R. Prasad, S. A. Yadav, P. K. Srivastava, G. Singh, H. S. Srivastava.
+                        <em>IEEE Geoscience and Remote Sensing Letters</em>, 2024.
+                        <span class="pub-tag first">First author</span>
+                    </li>
+                    <li>
+                        <a href="https://doi.org/10.1016/j.pce.2024.103594" target="_blank" rel="noopener"><strong>Development of a new Vegetation Modulated Soil Moisture Index for the spatial disaggregation of SMAP soil moisture data product.</strong></a>
+                        J. Sharma, R. Prasad, P. K. Srivastava, S. A. Yadav, <strong>S. K. Singh</strong>, B. Verma.
+                        <em>Physics and Chemistry of the Earth</em>, 2024.
+                        <span class="pub-tag coauthor">Co-author</span>
+                    </li>
+                    <li>
+                        <a href="https://doi.org/10.1109/InGARSS61818.2024.10984793" target="_blank" rel="noopener"><strong>Evaluating the Transferability of a Bistatic Radiative Transfer Model to Monostatic Scattering for Wheat Crop with Sentinel-1 SAR Dual Polarimetric Data.</strong></a>
+                        S. Khamrai, R. Prasad, S. A. Yadav, <strong>S. K. Singh</strong>, G. Singh, P. K. Srivastava, et al.
+                        <em>IEEE India Geoscience and Remote Sensing Symposium (InGARSS)</em>, 2024.
+                        <span class="pub-tag coauthor">Co-author</span>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- 2023 -->
+        <section class="section section--pubs">
+            <div class="pub-year-block">
+                <h3 class="pub-year-heading">2023</h3>
+                <ol class="pub-list">
+                    <li>
+                        <a href="https://doi.org/10.1016/j.rse.2023.113756" target="_blank" rel="noopener"><strong>Incorporation of first-order backscattered power in Water Cloud Model for improving the leaf area index retrieval using dual-polarized Sentinel-1 SAR data.</strong></a>
+                        <strong>S. K. Singh</strong>, R. Prasad, P. K. Srivastava, S. A. Yadav, V. P. Yadav, J. Sharma.
+                        <em>Remote Sensing of Environment</em>, 2023.
+                        <span class="pub-tag first">First author</span>
+                    </li>
+                    <li>
+                        <a href="https://doi.org/10.1080/01431161.2023.2251187" target="_blank" rel="noopener"><strong>Improved accuracy of volume power estimated from optimized dual polarized SAR decomposition.</strong></a>
+                        <strong>S. K. Singh</strong>, R. Prasad, V. Tiwari, P. K. Srivastava.
+                        <em>International Journal of Remote Sensing</em>, 2023.
+                        <span class="pub-tag first">First author</span>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- 2022 -->
+        <section class="section section--pubs">
+            <div class="pub-year-block">
+                <h3 class="pub-year-heading">2022</h3>
+                <ol class="pub-list">
+                    <li>
+                        <a href="https://doi.org/10.1080/01431161.2022.2150098" target="_blank" rel="noopener"><strong>Synergy of dual–polarimetric radar vegetation descriptor and Gaussian processes regression algorithm for estimation of leaf area index.</strong></a>
+                        <strong>S. K. Singh</strong>, R. Prasad, V. P. Yadav, S. A. Yadav, J. Sharma, P. K. Srivastava.
+                        <em>International Journal of Remote Sensing</em>, 2022.
+                        <span class="pub-tag first">First author</span>
+                    </li>
+                    <li>
+                        <a href="https://doi.org/10.1016/j.rse.2022.112959" target="_blank" rel="noopener"><strong>Far-field bistatic scattering simulation for rice crop biophysical parameters retrieval using modified radiative transfer model at X- and C-band.</strong></a>
+                        S. A. Yadav, R. Prasad, V. P. Yadav, B. Verma, <strong>S. K. Singh</strong>, J. Sharma.
+                        <em>Remote Sensing of Environment</em>, 2022.
+                        <span class="pub-tag coauthor">Co-author</span>
+                    </li>
+                    <li>
+                        <strong>Time-series polarimetric bistatic scattering decomposition using comprehensive modified first-order radiative transfer model at C-band for vegetative terrain and validation.</strong>
+                        S. A. Yadav, R. Prasad, P. K. Srivastava, <strong>S. K. Singh</strong>, J. Sharma, S. Khamrai.
+                        <em>International Journal of Remote Sensing</em>, 2022.
+                        <span class="pub-tag coauthor">Co-author</span>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- 2021 -->
+        <section class="section section--pubs">
+            <div class="pub-year-block">
+                <h3 class="pub-year-heading">2021</h3>
+                <ol class="pub-list">
+                    <li>
+                        <a href="https://doi.org/10.1117/1.JRS.15.014514" target="_blank" rel="noopener"><strong>Roughness characterization and disaggregation of coarse-resolution SMAP soil moisture using single-channel algorithm.</strong></a>
+                        J. Sharma, R. Prasad, P. K. Srivastava, <strong>S. K. Singh</strong>.
+                        <em>Journal of Applied Remote Sensing</em>, 2021.
+                        <span class="pub-tag coauthor">Co-author</span>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- 2019 -->
+        <section class="section section--pubs">
+            <div class="pub-year-block">
+                <h3 class="pub-year-heading">2019</h3>
+                <ol class="pub-list">
+                    <li>
+                        <strong>A comparison of machine-learning regression algorithms for the estimation of LAI using Landsat-8 satellite data.</strong>
+                        V. P. Yadav, R. Prasad, R. Bala, A. K. Vishwakarma, S. A. Yadav, <strong>S. K. Singh</strong>.
+                        <em>International Society for Photogrammetry and Remote Sensing</em>, 2019.
+                        <span class="pub-tag coauthor">Co-author</span>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- Conferences -->
+        <section class="section section--pubs">
+            <div class="pub-year-block">
+                <h3 class="pub-year-heading">Conferences &amp; Workshops</h3>
+                <ol class="pub-list">
+                    <li>
+                        <strong>Introduction to Drone Mapping and Data Collection.</strong>
+                        Tufts University (Grafton Campus), USA, September 2025.
+                    </li>
+                    <li>
+                        <strong>National Seminar on Grand Challenges in Earth System Sciences.</strong>
+                        Institute of Environment and Sustainable Department, BHU, India, 2023.
+                    </li>
+                    <li>
+                        <strong>Investigation of Optimized Modified Water Cloud Model with Semi-Empirical and Physical Surface Scattering Model for Retrieval of Leaf Area Index.</strong>
+                        Poster, American Geophysical Union (AGU) Fall Meeting, Chicago, IL, USA, 12–16 December 2022.
+                    </li>
+                </ol>
+            </div>
+        </section>
+
     </main>
 
-    <footer>
-        <p>&copy; 2024 Shubham Singh. All Rights Reserved.</p>
+    <footer class="site-footer">
+        <p>&copy; 2026 Shubham Singh · Last updated May 2026 · Built with care.</p>
     </footer>
 
 </body>

@@ -3,92 +3,284 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Home | Shubham Singh</title>
+    <title>Shubham Singh | Postdoctoral Fellow, Tufts University</title>
+    <meta name="description" content="Shubham Singh – Postdoctoral Fellow at Tufts University specializing in SAR and optical remote sensing, machine learning for geospatial analysis, and Earth observation.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
     <script defer src="script.js"></script>
 </head>
 <body>
-    <!-- Hero Section -->
-    <header class="hero">
-        <div class="hero-content">
-            <h1>Unveiling Earth's Hidden Stories from Space</h1>
-            <p>Exploring Earth's landscapes through SAR and Optical Remote Sensing.</p>
-            <button class="btn" id="explore-btn">Explore My Research</button>
+
+    <!-- Navigation -->
+    <nav class="site-nav">
+        <div class="nav-inner">
+            <a href="index.html" class="nav-brand">Shubham Singh</a>
+            <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="primary-nav">☰</button>
+            <ul class="nav-links" id="primary-nav">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="research.html">Research</a></li>
+                <li><a href="publications.html">Publications</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
         </div>
-    </header>
+    </nav>
 
-    <!-- Popup Modal -->
-    <div id="popup" class="popup hidden">
-        <div class="popup-content">
-            <span class="close-btn" id="close-btn">&times;</span>
-            <h2>Navigate Through My Work</h2>
-            <div class="popup-buttons">
-                <a href="about.html" class="popup-btn">About</a>
-                <a href="research.html" class="popup-btn">Research</a>
-                <a href="publications.html" class="popup-btn">Publications</a>
-                <a href="contact.html" class="popup-btn">Contact</a>
+    <main class="container">
+
+        <!-- Profile / Hero (two-column: bio left, news right) -->
+        <section class="profile">
+            <div class="profile-main">
+                <div class="profile-photo-wrap">
+                    <img src="assets/profile.jpg" alt="Shubham Singh" class="profile-photo" width="200" height="240">
+                </div>
+                <div class="profile-info">
+                    <h1>Shubham Singh, Ph.D.</h1>
+                    <p class="title">Postdoctoral Fellow</p>
+                    <p class="affiliation">
+                        Department of Urban and Environmental Policy &amp; Planning<br>
+                        <a href="https://www.tufts.edu/" target="_blank" rel="noopener">Tufts University</a>, Medford, MA, USA
+                    </p>
+                    <p class="affiliation-emails">
+                        <a href="mailto:shubhams12101@gmail.com">shubhams12101@gmail.com</a><br>
+                        <a href="mailto:shubham.singh@tufts.edu">shubham.singh@tufts.edu</a>
+                    </p>
+
+                    <div class="social-links">
+                        <a href="assets/Shubham_Singh_CV.pdf" target="_blank" rel="noopener">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+                            CV
+                        </a>
+                        <a href="https://scholar.google.com/citations?user=nNYoDawAAAAJ&amp;hl=en" target="_blank" rel="noopener">
+                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 14l-9-7 9-7 9 7-9 7zm0 2.5l-7-5.45v3.65L12 20.5l7-5.8v-3.65L12 16.5z"/></svg>
+                            Scholar
+                        </a>
+                        <a href="https://github.com/roymustang11" target="_blank" rel="noopener">
+                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.36-3.87-1.36-.52-1.32-1.27-1.67-1.27-1.67-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.02 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.72-1.54-2.55-.29-5.23-1.27-5.23-5.66 0-1.25.45-2.27 1.18-3.07-.12-.29-.51-1.46.11-3.04 0 0 .96-.31 3.15 1.17.91-.25 1.89-.38 2.86-.39.97.01 1.95.14 2.87.39 2.18-1.48 3.14-1.17 3.14-1.17.62 1.58.23 2.75.11 3.04.74.8 1.18 1.82 1.18 3.07 0 4.41-2.69 5.36-5.25 5.65.41.36.78 1.06.78 2.13v3.16c0 .31.21.67.8.56C20.21 21.39 23.5 17.08 23.5 12 23.5 5.65 18.35.5 12 .5z"/></svg>
+                            GitHub
+                        </a>
+                        <a href="https://linkedin.com/in/shubhams11" target="_blank" rel="noopener">
+                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z"/></svg>
+                            LinkedIn
+                        </a>
+                    </div>
+                </div>
+
+                <div class="profile-bio">
+                    <p>
+                        I am a researcher working at the intersection of <strong>remote sensing</strong>,
+                        <strong>machine learning</strong>, and <strong>Earth system science</strong>. My work
+                        develops scattering models, polarimetric decomposition algorithms, and deep-learning
+                        pipelines for monitoring vegetation, soil moisture, and environmental hazards using
+                        SAR (Sentinel-1, RISAT-1A) and optical (Sentinel-2, MODIS, Landsat) datasets.
+                    </p>
+                    <p>
+                        Currently at Tufts, I build multi-scale geospatial models that fuse satellite
+                        observations with climate and socioeconomic data to study dengue outbreaks in Peru
+                        and global landslide regimes. Previously I was a Geospatial Analyst at
+                        <a href="https://galaxeye.space/" target="_blank" rel="noopener">GalaxEye Space</a>
+                        and earned my Ph.D. in Physics from
+                        <a href="https://www.iitbhu.ac.in/" target="_blank" rel="noopener">Indian Institute of Technology (BHU) Varanasi</a>.
+                    </p>
+                </div>
             </div>
-        </div>
-    </div>
 
-    <!-- Introduction Section -->
-    <section class="intro">
-        <div class="intro-image">
-            <img src="assets/profile.jpg" alt="Shubham Singh">
-        </div>
-        <div class="intro-text">
-            <h2>Welcome!</h2>
-            <p>
-                My name is <strong>Shubham Singh</strong>, currently a <strong>Postdoctoral Fellow</strong> at the Department of <strong>Urban and Environmental Policy and Planning</strong> at <strong>Tufts University, MA, USA</strong>.  
-                <br><br>
-                Previously, I was a <strong>Geospatial Analyst</strong> at <strong>GalaxEye Space</strong> in Bengaluru, India. I earned my <strong>PhD in Physics</strong> from the <strong>Indian Institute of Technology (BHU) Varanasi, India</strong>.  
-                <br><br>
-                I specialize in <strong>Synthetic Aperture Radar (SAR)</strong> and <strong>Optical Remote Sensing</strong>—technologies that reveal Earth's secrets even through clouds and darkness. From <strong>mapping deforestation</strong> to <strong>assessing disaster damage</strong>, my work transforms raw satellite data into actionable insights, making our world more transparent and informed.
-            </p>
-        </div>
-    </section>
+            <!-- News pinned to the right -->
+            <aside class="profile-news" id="news">
+                <h2>News</h2>
+                <ul class="news-list">
+                    <li>
+                        <span class="news-date">Mar 2026</span>
+                        <span>Co-authored paper accepted in <em>Advances in Space Research</em> on vegetation indices for soil moisture estimation.</span>
+                    </li>
+                    <li>
+                        <span class="news-date">Sep 2025</span>
+                        <span>Attended <strong>Drone Mapping &amp; Data Collection</strong> workshop at Tufts (Grafton Campus).</span>
+                    </li>
+                    <li>
+                        <span class="news-date">Oct 2024</span>
+                        <span>Joined <strong>Tufts University</strong> as a Postdoctoral Fellow.</span>
+                    </li>
+                    <li>
+                        <span class="news-date">Sep 2024</span>
+                        <span>Paper accepted in <em>IEEE GRSL</em> on optical–SAR fusion for LAI estimation.</span>
+                    </li>
+                    <li>
+                        <span class="news-date">Mar 2024</span>
+                        <span>Successfully defended my Ph.D. thesis at <strong>Indian Institute of Technology (BHU) Varanasi</strong>.</span>
+                    </li>
+                    <li>
+                        <span class="news-date">Dec 2022</span>
+                        <span>Presented poster at <strong>AGU Fall Meeting 2022</strong>, Chicago.</span>
+                    </li>
+                </ul>
+            </aside>
+        </section>
 
-    <!-- Focus Areas Section -->
-    <section class="focus-areas">
-        <h2>My Areas of Expertise</h2>
-        <div class="focus-grid">
-            <div class="focus-card">
-                <h3>📡 SAR Imaging</h3>
-                <p>Using radar technology to capture detailed Earth images, day or night, in any weather.</p>
+        <!-- Research Interests -->
+        <section class="section" id="interests">
+            <h2>Research Interests</h2>
+            <div class="interests-grid">
+                <div class="interest-card">
+                    <h3>SAR &amp; Polarimetry</h3>
+                    <p>Polarimetric decomposition, scattering models, and InSAR for surface and biophysical parameter retrieval.</p>
+                </div>
+                <div class="interest-card">
+                    <h3>Optical–SAR Fusion</h3>
+                    <p>Multi-sensor fusion of Sentinel-1/2, RISAT-1A, MODIS, and Landsat data for vegetation and soil monitoring.</p>
+                </div>
+                <div class="interest-card">
+                    <h3>Machine &amp; Deep Learning</h3>
+                    <p>Graph neural networks, deep learning, and foundation models for large-scale Earth observation analysis.</p>
+                </div>
+                <div class="interest-card">
+                    <h3>Environmental Hazards</h3>
+                    <p>Predictive modeling of dengue outbreaks, landslides, and disaster impacts using geospatial data.</p>
+                </div>
+                <div class="interest-card">
+                    <h3>Biophysical Retrieval</h3>
+                    <p>LAI, NDVI, RVI, and soil moisture estimation through radiative transfer models and ML algorithms.</p>
+                </div>
+                <div class="interest-card">
+                    <h3>Cloud Geocomputing</h3>
+                    <p>Google Earth Engine, HPC, and cloud-based pipelines for large-scale spatial analysis and integration.</p>
+                </div>
             </div>
-            <div class="focus-card">
-                <h3>🌞 Optical Remote Sensing</h3>
-                <p>Capturing vibrant, high-resolution images of Earth's surface using sunlight reflections.</p>
-            </div>
-            <div class="focus-card">
-                <h3>🌱 Environmental Monitoring</h3>
-                <p>Tracking environmental changes like deforestation, glacier melting, and more.</p>
-            </div>
-            <div class="focus-card">
-                <h3>🚨 Disaster Assessment</h3>
-                <p>Rapid assessment of damage caused by floods, earthquakes, and other disasters.</p>
-            </div>
-        </div>
-    </section>
+        </section>
 
-<!-- Let's Collaborate Section -->
-<section class="collaborate">
-    <div class="collaborate-wave"></div>
-    <div class="collaborate-content">
-        <h2>Let's Collaborate 🚀</h2>
-        <p>
-            Passionate about remote sensing, geospatial analysis, or innovative environmental solutions? 
-            Let's join forces to create impactful projects and drive meaningful change together.
-        </p>
-        <a href="contact.html" class="btn btn-collaborate">Start a Conversation</a>
-    </div>
-</section>
+        <!-- Selected Publications -->
+        <section class="section" id="selected-publications">
+            <h2>Selected Publications</h2>
+            <ul class="pub-selected">
+                <li>
+                    <div class="pub-title">
+                        <a href="https://doi.org/10.1109/LGRS.2024.3453046" target="_blank" rel="noopener">Fusion of optical and SAR data using three approaches for the estimation of LAI with modified Integral Equation Model</a>
+                    </div>
+                    <div class="pub-authors"><strong>S. K. Singh</strong>, R. Prasad, S. A. Yadav, P. K. Srivastava, G. Singh, H. S. Srivastava</div>
+                    <div class="pub-venue">IEEE Geoscience and Remote Sensing Letters, 2024.</div>
+                </li>
+                <li>
+                    <div class="pub-title">
+                        <a href="https://doi.org/10.1016/j.rse.2023.113756" target="_blank" rel="noopener">Incorporation of first-order backscattered power in Water Cloud Model for improving leaf area index retrieval using dual-polarized Sentinel-1 SAR data</a>
+                    </div>
+                    <div class="pub-authors"><strong>S. K. Singh</strong>, R. Prasad, P. K. Srivastava, S. A. Yadav, V. P. Yadav, J. Sharma</div>
+                    <div class="pub-venue">Remote Sensing of Environment, 2023.</div>
+                </li>
+                <li>
+                    <div class="pub-title">
+                        <a href="https://doi.org/10.1080/01431161.2023.2251187" target="_blank" rel="noopener">Improved accuracy of volume power estimated from optimized dual polarized SAR decomposition</a>
+                    </div>
+                    <div class="pub-authors"><strong>S. K. Singh</strong>, R. Prasad, V. Tiwari, P. K. Srivastava</div>
+                    <div class="pub-venue">International Journal of Remote Sensing, 2023.</div>
+                </li>
+                <li>
+                    <div class="pub-title">
+                        <a href="https://doi.org/10.1080/01431161.2022.2150098" target="_blank" rel="noopener">Synergy of dual–polarimetric radar vegetation descriptor and Gaussian processes regression algorithm for estimation of leaf area index</a>
+                    </div>
+                    <div class="pub-authors"><strong>S. K. Singh</strong>, R. Prasad, V. P. Yadav, S. A. Yadav, J. Sharma, P. K. Srivastava</div>
+                    <div class="pub-venue">International Journal of Remote Sensing, 2022.</div>
+                </li>
+            </ul>
+            <a href="publications.html" class="see-all-link">See all publications →</a>
+        </section>
 
+        <!-- Education -->
+        <section class="section" id="education">
+            <h2>Education</h2>
+            <ul class="timeline">
+                <li class="timeline-item">
+                    <div class="timeline-date">2018 – 2024</div>
+                    <div class="timeline-body">
+                        <h3>Ph.D. in Physics</h3>
+                        <div class="institution">Indian Institute of Technology (BHU) Varanasi, India</div>
+                        <p>Thesis: <em>Development of Scattering Algorithm Through Polarimetric Decomposition Technique for Surface and Biophysical Parameters Estimation Using Machine Learning.</em></p>
+                        <p class="muted small">Degree awarded March 2024.</p>
+                    </div>
+                </li>
+                <li class="timeline-item">
+                    <div class="timeline-date">2012 – 2017</div>
+                    <div class="timeline-body">
+                        <h3>BS-MS Dual Degree (Physics)</h3>
+                        <div class="institution">Indian Institute of Science Education and Research (IISER), Bhopal, India</div>
+                        <p>Major: Physics (Cosmology). Master's thesis on CMB anisotropy and low-multipole anomalies.</p>
+                    </div>
+                </li>
+            </ul>
+        </section>
 
-    
-    <!-- Footer -->
-    <footer>
-        <p>&copy; 2024 Shubham Singh. All Rights Reserved.</p>
+        <!-- Experience -->
+        <section class="section" id="experience">
+            <h2>Experience</h2>
+            <ul class="timeline">
+                <li class="timeline-item">
+                    <div class="timeline-date">Oct 2024 – Present</div>
+                    <div class="timeline-body">
+                        <h3>Postdoctoral Fellow</h3>
+                        <div class="institution">Tufts University · Medford, MA, USA</div>
+                        <p>Multi-scale geospatial modeling for environmental change, dengue outbreak prediction, and global landslide regime analysis using SAR, optical, and climate datasets.</p>
+                    </div>
+                </li>
+                <li class="timeline-item">
+                    <div class="timeline-date">Nov 2023 – Jul 2024</div>
+                    <div class="timeline-body">
+                        <h3>Geospatial Analyst</h3>
+                        <div class="institution">GalaxEye Space · Bengaluru, India</div>
+                        <p>Built SAR interferometry (InSAR) pipelines, automated CCD/ISAR workflows, and developed UAV-SAR image-formation algorithms.</p>
+                    </div>
+                </li>
+                <li class="timeline-item">
+                    <div class="timeline-date">Jul 2018 – Nov 2023</div>
+                    <div class="timeline-body">
+                        <h3>Research Scholar</h3>
+                        <div class="institution">Indian Institute of Technology (BHU) Varanasi · India</div>
+                        <p>Developed scattering models and SAR–optical fusion deep-learning algorithms (≥91% validation accuracy) for biophysical parameter retrieval.</p>
+                    </div>
+                </li>
+                <li class="timeline-item">
+                    <div class="timeline-date">Aug – Dec 2017</div>
+                    <div class="timeline-body">
+                        <h3>Junior Research Fellow</h3>
+                        <div class="institution">IISER Bhopal · India</div>
+                        <p>Statistical and computational modeling of polymer translocation through nanopores using MCMC methods.</p>
+                    </div>
+                </li>
+            </ul>
+        </section>
+
+        <!-- Awards -->
+        <section class="section" id="awards">
+            <h2>Awards &amp; Honors</h2>
+            <ul class="timeline">
+                <li class="timeline-item">
+                    <div class="timeline-date">2018 – 2023</div>
+                    <div class="timeline-body">
+                        <h3>INSPIRE Fellowship (Ph.D.)</h3>
+                        <div class="institution">Department of Science &amp; Technology, Government of India</div>
+                    </div>
+                </li>
+                <li class="timeline-item">
+                    <div class="timeline-date">2012 – 2017</div>
+                    <div class="timeline-body">
+                        <h3>INSPIRE Scholar (BS-MS)</h3>
+                        <div class="institution">Department of Science &amp; Technology, Government of India</div>
+                    </div>
+                </li>
+                <li class="timeline-item">
+                    <div class="timeline-date">2012</div>
+                    <div class="timeline-body">
+                        <h3>Top 1% in Senior Secondary Examination</h3>
+                        <div class="institution">Uttar Pradesh State, India</div>
+                    </div>
+                </li>
+            </ul>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 Shubham Singh · Last updated May 2026 · Built with care.</p>
     </footer>
+
 </body>
 </html>
