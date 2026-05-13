@@ -4,8 +4,8 @@
    ========================================================= */
 
 :root {
-    --max-width: 980px;
-    --content-width: 860px;
+    --max-width: 1360px;
+    --content-width: 1240px;
     --color-bg: #ffffff;
     --color-bg-soft: #f7f7f5;
     --color-text: #1d1d1f;
@@ -121,7 +121,7 @@ img { max-width: 100%; display: block; }
 .nav-inner {
     max-width: var(--max-width);
     margin: 0 auto;
-    padding: 0.85rem 0.75rem;
+    padding: 0.85rem 0.4rem;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -196,11 +196,11 @@ img { max-width: 100%; display: block; }
 .container {
     max-width: var(--max-width);
     margin: 0 auto;
-    padding: 0 0.75rem;
+    padding: 0 0.4rem;
 }
 
 .section {
-    padding: 3rem 0;
+    padding: 1rem 0;
     border-bottom: 1px solid var(--color-border);
 }
 
@@ -211,8 +211,8 @@ img { max-width: 100%; display: block; }
     text-transform: uppercase;
     letter-spacing: 0.08em;
     color: var(--color-text);
-    margin-bottom: 1.5rem;
-    padding-bottom: 0.5rem;
+    margin-bottom: 0.75rem;
+    padding-bottom: 0.35rem;
     border-bottom: 2px solid var(--color-text);
     display: inline-block;
 }
@@ -221,10 +221,10 @@ img { max-width: 100%; display: block; }
    Hero / Profile (two-column: bio left, news right)
    ========================================================= */
 .profile {
-    padding: 3rem 0 2.5rem;
+    padding: 1rem 0 0.75rem;
     display: grid;
-    grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr);
-    gap: 2.75rem;
+    grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+    gap: 2.5rem;
     align-items: start;
 }
 
@@ -332,11 +332,11 @@ img { max-width: 100%; display: block; }
 }
 
 .profile-news .news-list li {
-    grid-template-columns: 80px 1fr;
-    gap: 0.75rem;
-    font-size: 0.88rem;
-    padding: 0.55rem 0;
-    line-height: 1.5;
+    grid-template-columns: 90px 1fr;
+    gap: 0.85rem;
+    font-size: 0.92rem;
+    padding: 0.6rem 0;
+    line-height: 1.55;
 }
 
 .profile-news .news-date {
