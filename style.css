@@ -4,7 +4,7 @@
    ========================================================= */
 
 :root {
-    --max-width: 1240px;
+    --max-width: 980px;
     --content-width: 860px;
     --color-bg: #ffffff;
     --color-bg-soft: #f7f7f5;
@@ -121,7 +121,7 @@ img { max-width: 100%; display: block; }
 .nav-inner {
     max-width: var(--max-width);
     margin: 0 auto;
-    padding: 0.85rem 1.5rem;
+    padding: 0.85rem 0.75rem;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -196,7 +196,7 @@ img { max-width: 100%; display: block; }
 .container {
     max-width: var(--max-width);
     margin: 0 auto;
-    padding: 0 1.5rem;
+    padding: 0 0.75rem;
 }
 
 .section {
