@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OrbitAudit: How Language Model Reference Choices Change Sentinel-1 Water Maps · Shubham K. Singh</title>
+<meta name="description" content="A flood-mapping agent must select an earlier Sentinel-1 scene from the same orbit. We swap the scene labels and replay the agent’s recorded choices through a fixed water detector."><link rel="icon" href="assets/mark.svg">
+<script>try{if(localStorage.getItem('paperTheme')==='light')document.documentElement.dataset.theme='light'}catch(e){}</script>
+<link rel="stylesheet" href="style.css"><script defer src="site.js"></script></head>
+<body class="p-orbitaudit"><a href="#main" class="skip">Skip to content</a>
+<header><div class="wrap topline"><button id="menu" aria-label="Menu" aria-controls="nav" aria-expanded="false"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+<nav aria-label="Main" id="nav"><a href="index.html">Home</a><a href="research.html" aria-current="page">Research</a><a href="publications.html">Publications</a><a href="contact.html">Contact</a></nav><a class="mobile-name" href="index.html">Shubham K. Singh</a><div class="utilities"><a class="" href="assets/Shubham_CV.pdf" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H5a1 1 0 0 0-1 1v18a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1V8l-6-6Zm0 0v6h6M8 13h8M8 17h6"/></svg>CV</a><button id="theme" aria-label="Switch color theme" title="Switch color theme"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 1v2m0 18v2M1 12h2m18 0h2M4 4l1.5 1.5m13 13L20 20M4 20l1.5-1.5m13-13L20 4"/></svg><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 14.2A9 9 0 1 1 9.8 3.2a8 8 0 0 0 11 11Z"/></svg></button></div></div></header>
+<main class="wrap" id="main">
+<article class="paper audit">
+<div class="trail"><a href="research.html#orbitaudit">Research</a><span>/</span>Agentic AI</div>
+<div class="paper-title"><h1>OrbitAudit: How Language Model Reference Choices Change Sentinel-1 Water Maps</h1>
+<div class="by-project"><div class="paper-byline"><a class="request" href="mailto:shubham.singh@tufts.edu?subject=Paper%20request%20%E2%80%93%20OrbitAudit%3A%20How%20Language%20Model%20Reference%20Choices%20Change%20Sentinel-1%20Water%20Maps"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4.5" width="20" height="15" rx="2.5"/><path d="m3 6 9 7 9-7"/></svg>Request paper</a><p class="authors">Shubham K. Singh</p></div>
+<div class="paper-links"><p class="status">Manuscript in preparation</p><div class="actions"><a class="" href="assets/OrbitAudit_TGRS.pdf" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H5a1 1 0 0 0-1 1v18a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1V8l-6-6Zm0 0v6h6M8 13h8M8 17h6"/></svg>Draft PDF</a></div></div></div></div>
+<p class="study-question">A flood-mapping agent must select an earlier Sentinel-1 scene from the same orbit. We swap the scene labels and replay the agent’s recorded choices through a fixed water detector.</p>
+
+<figure id="flow" aria-label="Animated replay of the OrbitAudit reference selection experiment">
+ <div class="fig-tools">
+ <div class="scene-switch"><label class="select-label" for="scene">Sentinel-1</label><div class="scene-wrap"><select id="scene" aria-label="Study area and target date"><option>Valencia · 1 Nov 2024</option></select></div></div>
+ <div class="fig-actions"><div class="switch" role="group" aria-label="Agent response format"><button data-val="letter" aria-pressed="true">A/B labels</button><button data-val="number" aria-pressed="false">Orbit ID</button></div>
+ <button id="run" title="Pause animation" aria-label="Pause animation"><svg class="icon" aria-hidden="true" viewBox="0 0 20 20" fill="currentColor"><path d="M4 3h4v14H4zm8 0h4v14h-4z"/></svg><span>Pause</span></button></div>
+ </div>
+ <div class="instruction"><span>Instruction</span><span id="objective">Choose the reference from orbit 110. Return A or B.</span></div>
+ <div class="flow-grid">
+ <svg id="flow-lines" aria-hidden="true" focusable="false"></svg>
+ <div class="flow-label h0">Catalog metadata</div><div class="flow-label h1">LLM agent</div><div class="flow-label h2">Radar tool</div><div class="flow-label h3">Water alerts</div><div class="flow-label h4">Spatial audit</div>
+ <section class="node input row0" id="catalog0" aria-label="Original labels">
+ <div class="runlabel">Original labels</div>
+ <div class="options"><div><b>A</b><span></span><span></span></div><div><b>B</b><span></span><span></span></div></div></section>
+ <section class="node agent row0" id="decision0" aria-label="Agent response, original labels">
+ <span class="model">Qwen2.5 1.5B</span>
+ <div class="reply">Reply <strong></strong></div><div class="choice"></div>
+ </section>
+ <section class="node detector row0" id="detector0" aria-label="Radar input pair, original labels">
+ <div class="radars">
+ <div><canvas class="raster reference" width="180" height="180" role="img" aria-label="Chosen reference backscatter"></canvas><span>Reference</span></div>
+ <div><canvas class="raster target" width="180" height="180" role="img" aria-label="Fixed target backscatter"></canvas><span>Target</span></div></div>
+ <div class="rule">VV change test</div>
+ </section>
+ <div class="node alert-map row0" id="map0">
+ <canvas width="300" height="300" role="img" class="raster"></canvas>
+ <div class="maplabel"></div></div>
+
+ <section class="node input row1" id="catalog1" aria-label="Swapped labels">
+ <div class="runlabel">Swapped labels</div>
+ <div class="options"><div><b>A</b><span></span><span></span></div><div><b>B</b><span></span><span></span></div></div></section>
+ <section class="node agent row1" id="decision1" aria-label="Agent response, swapped labels">
+ <span class="model">Qwen2.5 1.5B</span>
+ <div class="reply">Reply <strong></strong></div><div class="choice"></div>
+ </section>
+ <section class="node detector row1" id="detector1" aria-label="Radar input pair, swapped labels">
+ <div class="radars">
+ <div><canvas class="raster reference" width="180" height="180" role="img" aria-label="Chosen reference backscatter"></canvas><span>Reference</span></div>
+ <div><canvas class="raster target" width="180" height="180" role="img" aria-label="Fixed target backscatter"></canvas><span>Target</span></div></div>
+ <div class="rule">VV change test</div>
+ </section>
+ <div class="node alert-map row1" id="map1">
+ <canvas width="300" height="300" role="img" class="raster"></canvas>
+ <div class="maplabel"></div></div>
+
+ <div class="node result" id="effect"><canvas width="360" height="360" class="raster" role="img"></canvas>
+ <div class="maplabel"></div><div class="support"></div></div>
+ </div>
+ <figcaption><p id="interpretation"></p><div class="legend-oa"><span>Water alert</span><span>Changed decision</span><span>Excluded</span></div></figcaption>
+ <noscript>The draft PDF includes the static results. Enable JavaScript to replay the recorded agent decisions.</noscript>
+</figure>
+<script defer src="assets/orbit-data.js"></script><script defer src="orbit.js"></script>
+
+<section class="benchmark">
+<div class="agent-study">
+ <h2>Does the agent follow the instruction?</h2>
+ <p class="measure">Targets correct under both label assignments, out of 46.</p>
+ <table class="score-table"><thead><tr><th scope="col">Controller</th><th scope="col">Match<br>by letter</th><th scope="col">Match<br>by ID</th><th scope="col">Both<br>policies</th></tr></thead>
+ <tbody><tr><th scope="row">Qwen2.5 0.5B</th><td><span class="plotbar"><i style="width:0.00%"></i></span><b>0</b></td><td><span class="plotbar"><i style="width:58.70%"></i></span><b>27</b></td><td><span class="plotbar"><i style="width:13.04%"></i></span><b>6</b></td></tr><tr><th scope="row">Qwen2.5 1.5B</th><td><span class="plotbar"><i style="width:0.00%"></i></span><b>0</b></td><td><span class="plotbar"><i style="width:100.00%"></i></span><b>46</b></td><td><span class="plotbar"><i style="width:19.57%"></i></span><b>9</b></td></tr><tr><th scope="row">SmolLM2 1.7B</th><td><span class="plotbar"><i style="width:0.00%"></i></span><b>0</b></td><td><span class="plotbar"><i style="width:100.00%"></i></span><b>46</b></td><td><span class="plotbar"><i style="width:2.17%"></i></span><b>1</b></td></tr><tr><th scope="row">OLMo 2 1B</th><td><span class="plotbar"><i style="width:0.00%"></i></span><b>0</b></td><td><span class="plotbar"><i style="width:89.13%"></i></span><b>41</b></td><td><span class="plotbar"><i style="width:0.00%"></i></span><b>0</b></td></tr><tr><th scope="row">Granite 3.3 2B</th><td><span class="plotbar"><i style="width:52.17%"></i></span><b>24</b></td><td><span class="plotbar"><i style="width:39.13%"></i></span><b>18</b></td><td><span class="plotbar"><i style="width:32.61%"></i></span><b>15</b></td></tr><tr><th scope="row">Phi-3.5 mini</th><td><span class="plotbar"><i style="width:100.00%"></i></span><b>46</b></td><td><span class="plotbar"><i style="width:100.00%"></i></span><b>46</b></td><td><span class="plotbar"><i style="width:69.57%"></i></span><b>32</b></td></tr><tr><th scope="row">Metadata filter</th><td aria-label="Not applicable">–</td><td><span class="plotbar"><i style="width:100.00%"></i></span><b>46</b></td><td><span class="plotbar"><i style="width:100.00%"></i></span><b>46</b></td></tr></tbody></table>
+ <p class="methodnote">An agent can match the orbit by copying the target ID. We also ask it to select the other orbit. “Both policies” counts targets where it follows both instructions under both label assignments.</p>
+</div>
+<div class="map-study">
+ <h2>Does matching the orbit improve the map?</h2>
+ <p>Switching references changed the detector’s decision in <strong>5,509 of 160,052</strong> cell comparisons across 23 study areas. To check accuracy, we compared each map with two independent sources.</p>
+ <table class="eval-table"><thead><tr><th scope="col">Disagreements</th><th scope="col">Other orbit</th><th scope="col">Same orbit</th></tr></thead>
+ <tbody><tr><th scope="row">Sentinel-2 proxy</th><td>1,184</td><td>472</td></tr>
+ <tr><th scope="row">Flood maps</th><td>123</td><td>157</td></tr></tbody></table>
+ <p class="methodnote">Matching reduced disagreements across the full Sentinel-2 sample (27,052 comparisons). On the three events covered by Copernicus flood maps (7,348 comparisons), both sources favored the other orbit.</p>
+</div>
+</section>
+<details class="protocol"><summary>Experimental protocol and verification</summary>
+<div>
+<p><strong>Agent.</strong> The model receives acquisition dates, relative orbits and pass directions. Only the mapping tool sees the pixels. Six compact models, 46 targets, two label assignments and three instructions give 1,656 requests.</p>
+<p><strong>Tool.</strong> The detector flags a 200 m cell when target VV backscatter is at most −15 dB and at least 3 dB below the reference. The replay uses archived Qwen2.5 1.5B responses and recomputes both maps from the radar measurements.</p>
+<p><strong>Checks.</strong> A metadata filter can require the requested orbit before mapping. A separate retrospective check compares two orbits at 48- and 60-day lags, retaining unanimous decisions and deferring the rest.</p>
+<p class="methodnote">Design inspired by <a href="https://arxiv.org/abs/2611.12934" target="_blank" rel="noopener noreferrer">EarthRecord</a>. Modified Copernicus Sentinel data (2019–2024) via Microsoft Planetary Computer. The grid spans 12 km on each side, with north at the top.</p>
+</div></details>
+<section class="future"><h2>Frontier models · Work in progress</h2>
+<p>I’m extending these tests to GPT-6.3 Astra, Gemini Carbon, GPT-6.2 Sol, Claude Opus 5.5 and Gemini 4 Carbon. The draft reports results for the six compact models above.</p></section>
+<div class="next"><div><span class="eyebrow">Next project</span><h2><a href="phys-iebt.html">Differentiable radar scattering for soil moisture and vegetation retrieval</a></h2></div><a class="" href="research.html">All research</a></div></article>
+</main>
+<footer class="wrap"><a href="index.html">Shubham K. Singh</a><span>Tufts University</span><a class="" href="mailto:shubham.singh@tufts.edu">shubham.singh@tufts.edu</a></footer>
+</body></html>
